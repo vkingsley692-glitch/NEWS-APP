@@ -1972,3 +1972,18 @@ Communities, events and participation.
 One important development principle: The first release should prioritise a reliable news feed and social communication experience. Voice notes, stickers, reactions and comments should be treated as core functionality, not decorative extras.
 
 This is the foundation I recommend taking into UI/UX design and technical development.
+
+---
+
+## Running the COMSSA360 prototype
+
+This repository includes a responsive React/Vite prototype of the campus news and community experience described above.
+
+```bash
+npm install
+npm run dev
+```
+
+Open the URL shown by Vite. Run `npm run build` to create a production build.
+
+The prototype uses sample editorial content. Visitors can browse, search, filter and read stories. The join flow is **demo-only**, not authentication: the entered name and saved stories are stored in the current browser; likes and comments last only for the current session. No backend, messaging, administrative access, verification, or real notifications are connected yet. The additional sections marked coming soon are placeholders for later development.
